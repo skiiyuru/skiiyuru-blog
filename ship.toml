@@ -1,0 +1,13 @@
+title = "Stephen Kiiyuru"
+site-url = "https://skiiyuru.com"
+open-graph = true
+twitter-card = true
+toc = true
+toc-depth = 4
+css = "styles.css"
+nav-links = [
+    { text = "Blog", href = "posts/index.html"}
+]
+tools = [
+    { icon = "github", href = "https://github.com/skiiyuru"}
+]
